@@ -3,7 +3,7 @@
 
 **Applies to:** CEnTR\*CANON v1 (`mod_gather` ingest pipeline)
 **Document status:** Draft
-**Maintainer:** CEnTRInnovations CAFE Lab
+**Maintainer:** CEnTRInnovations
 
 ---
 
