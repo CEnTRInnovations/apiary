@@ -5,7 +5,7 @@ visual facilitation method that helps groups surface connections between
 concepts, bridge diverse ways of knowing, and build shared understanding 
 across difference.
 
-[Live App](https://centrinnovations.github.io/hexagons/)
+[Live App](https://apiary.centrinnovations.com/)
 
 ![An example of hexagonal thinking in action](hexagons.png)
 
@@ -72,7 +72,7 @@ because it:
 
 ## Getting Started
 
-No installation required. Visit the [centrinnovations.github.io/hexagons](live app). 
+No installation required. Visit the [live app](https://apiary.centrinnovations.com/). 
 (Icon suggestions download the embedding model on first use and cache 
 it; the rest of the app works fully offline.)
 

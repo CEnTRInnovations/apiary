@@ -1,8 +1,8 @@
 # CLAUDE.md — Apiary
 
-**Apiary** is a browser-based hexagonal thinking tool built and maintained by CEnTRInnovations CAFE Lab. It supports participatory visual facilitation in community-engaged research and education contexts.
+**Apiary** is a browser-based hexagonal thinking tool built and maintained by CEnTRInnovations. It supports participatory visual facilitation in community-engaged research and education contexts.
 
-Live at: [centrinnovations.github.io/hexagons/](https://centrinnovations.github.io/hexagons/)
+Live at: [apiary.centrinnovations.com](https://apiary.centrinnovations.com/)
 
 ---
 
@@ -207,6 +207,6 @@ Apiary is part of the **CEnTRInnovations open tools ecosystem**. Its immediate d
 
 When the optional **direction** + **magnitude** dimensions are enabled, an Apiary map also serves **MICMAC** structural analysis (influence × dependence) downstream: the directed weighted edge list is pivoted straight into an influence matrix (`M[from][to] += weight`) by the consuming tool, not by Apiary.
 
-Related infrastructure: CEnTR\*MAP (spatial analysis), CEnTR\*SEEK (literature synthesis), CEnTR\*IMPACT (impact mapping), CAFE Lab (the coordinating research lab).
+Related infrastructure: CEnTR\*MAP (spatial analysis), CEnTR\*SEEK (literature synthesis), CEnTR\*IMPACT (impact mapping), and the rest of the CEnTR\* system.
 
 Maintained by Jeremy Price, Indiana University Indianapolis.
